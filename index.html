@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hôme</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+  <!-- LOADER OVERLAY -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-bar">
+        <div class="loader-fill"></div>
+      </div>
+      <div class="loader-percent" id="loaderPercent">0%</div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+ <nav class="nav">
+  <div class="nav-logo">
+    <img src="img/logo.png" alt="HOA Logo">
+  </div>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+  <!-- Main stage -->
+  <div class="stage">
+    <video id="bgVideoA" class="bg-layer" autoplay loop muted playsinline></video>
+    <video id="bgVideoB" class="bg-layer" autoplay loop muted playsinline></video>
+
+    <div class="mask" id="mask">
+      <video id="maskVideoA" class="mask-layer" autoplay loop muted playsinline></video>
+      <video id="maskVideoB" class="mask-layer" autoplay loop muted playsinline></video>
+    </div>
+  </div>
+
+  <!-- Title OUTSIDE the stage so it never fades -->
+  <h1 id="portfolioTitle" class="portfolio-title">
+    HÒA’S<br>PORTFOLIO
+  </h1>
+
+  <script src="script.js"></script>
+</body>
+</html>
